@@ -1,0 +1,20 @@
+
+# Compiled binaries
+*.exe
+*.dll
+*.test
+
+# Build artifacts
+bin/
+dist/
+
+# Coverage
+coverage/
+coverage.out
+
+# Editor settings
+.vscode/
+.idea/
+
+# Environment files
+.env
